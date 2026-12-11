@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="662" height="58" viewBox="0 0 662 58" role="img" aria-label="> building opensource tools that solve common problems with unofficial solutions.">
+  <title>> building opensource tools that solve common problems with unofficial solutions.</title>
+  <style>
+    text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
+      font-size: 20px;
+      fill: #24292f;
+    }
+    .t1 { animation: r1 1.19s steps(55, end) 0.2s both; }
+    @keyframes r1 { from { clip-path: inset(0 100% 0 0) } to { clip-path: inset(0 0 0 0) } }
+    .t2 { animation: r2 0.57s steps(26, end) 1.36s both; }
+    @keyframes r2 { from { clip-path: inset(0 100% 0 0) } to { clip-path: inset(0 0 0 0) } }
+    .cur { fill: #24292f; opacity: 0; animation: blink 1.1s steps(1) 1.93s infinite; }
+    @keyframes blink { 0%, 50% { opacity: 1 } 50.01%, 100% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) {
+      .t1, .t2, .t3 { animation: none }
+      .cur { animation: none; opacity: 1 }
+    }
+  </style>
+  <text class="t1" x="331" y="22" text-anchor="middle" textLength="648" lengthAdjust="spacingAndGlyphs">&gt; building opensource tools that solve common problems</text>
+  <text class="t2" x="331" y="48" text-anchor="middle" textLength="312" lengthAdjust="spacingAndGlyphs">with unofficial solutions.</text>
+  <rect class="cur" x="490.0" y="31" width="3" height="20" rx="1.5"/>
+</svg>

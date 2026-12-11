@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="262.2" height="24" viewBox="0 0 262.2 24" role="img" aria-label="reverse engineering, mostly">
+  <title>reverse engineering, mostly</title>
+  <style>
+    .p { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; font-size: 16px; }
+    .s { fill: #e6edf3; }
+  </style>
+  <text class="p s" x="0" y="17.6" textLength="67.2" lengthAdjust="spacingAndGlyphs">reverse</text>
+  <text class="p s" x="76.8" y="17.6" textLength="182.4" lengthAdjust="spacingAndGlyphs">engineering, mostly</text>
+</svg>
